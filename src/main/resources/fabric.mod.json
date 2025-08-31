@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "spbrflsam",
+  "version": "${version}",
+  "name": "Spbrflsam",
+  "description": "Space potato backrooms revanced flash light stand alone mod",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/spbrflsam/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "com.github.herrchaos.spbrflsam.client.SpbrflsamDataGenerator"
+    ],
+    "client": [
+      "com.github.herrchaos.spbrflsam.client.SpbrflsamClient"
+    ],
+    "main": [
+      "com.github.herrchaos.spbrflsam.Spbrflsam"
+    ],
+    "cardinal-components": [
+      "com.github.herrchaos.spbrflsam.cca.InitializeComponents"
+    ]
+  },
+
+  "custom": {
+    "cardinal-components": [
+      "spbrflsam:player"
+    ]
+  },
+  "mixins": [
+    "spbrflsam.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
